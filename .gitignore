@@ -1,0 +1,5 @@
+.anchor
+target/
+node_modules/
+dist/
+scripts/*-keypair.json

@@ -1,0 +1,9 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "typeRoots": ["../node_modules/@types"],
+    "baseUrl": ".."
+  },
+  "include": ["./*.ts", "../target/types/*.ts"]
+}
